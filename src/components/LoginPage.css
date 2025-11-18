@@ -1,0 +1,24 @@
+.login{
+
+  border: 1px solid;
+  border-radius: 10px;
+  background-color: aquamarine;
+  height: 500px;
+  width: 350px;
+  color: black;
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+input{
+  height: 40px;
+  width: 300px;
+  margin-top: 4em;
+  background-color: white;
+  border-radius: 10px;
+}
+
+button{
+  margin-top: 50px;
+  width: 150px;
+}

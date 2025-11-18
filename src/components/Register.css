@@ -1,0 +1,17 @@
+.registercontainer{
+    border: 1px solid goldenrod;
+    height: 500px;
+    width: 320px;
+    background-color: black;
+    border-radius: 10px;
+    
+}
+
+h2{
+    font-family: 'Courier New', Courier, monospace;
+}
+button{
+    border-radius: 10px;
+    background-color: bluev;
+}
+
